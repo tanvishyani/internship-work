@@ -14,7 +14,6 @@
 
 ### Site Management
 - Understanding Frappe sites.
-- Creating `site1.localhost`.
 - Setting the default site and opening it in a browser.
 
 ### Frappe Desk
