@@ -1,4 +1,4 @@
-# Day 6 – Frappe Framework & Bench
+# Day 7 – Frappe Framework & Bench
 
 ## Topics Learned
 
