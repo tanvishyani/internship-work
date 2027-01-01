@@ -1,0 +1,65 @@
+[
+  {
+    "name": "EMP-001",
+    "owner": "Administrator",
+    "creation": "2027-01-01 12:01:31.281122",
+    "modified": "2027-01-01 12:01:31.281122",
+    "modified_by": "Administrator",
+    "docstatus": 0,
+    "idx": 0,
+    "employee_name": "Selvi",
+    "employee_id": "EMP-001",
+    "user_account": "Administrator",
+    "doctype": "Employee",
+    "skills": [
+      {
+        "name": "kl14m5nqgo",
+        "owner": "Administrator",
+        "creation": "2027-01-01 12:01:31.281122",
+        "modified": "2027-01-01 12:01:31.281122",
+        "modified_by": "Administrator",
+        "docstatus": 0,
+        "idx": 1,
+        "skill_name": "Python",
+        "experience": 1.0,
+        "level": "Intermediate",
+        "parent": "EMP-001",
+        "parentfield": "skills",
+        "parenttype": "Employee",
+        "doctype": "Employee Skills"
+      },
+      {
+        "name": "kl1q80pbo3",
+        "owner": "Administrator",
+        "creation": "2027-01-01 12:01:31.281122",
+        "modified": "2027-01-01 12:01:31.281122",
+        "modified_by": "Administrator",
+        "docstatus": 0,
+        "idx": 2,
+        "skill_name": "JavaScript",
+        "experience": 1.0,
+        "level": "Beginner",
+        "parent": "EMP-001",
+        "parentfield": "skills",
+        "parenttype": "Employee",
+        "doctype": "Employee Skills"
+      },
+      {
+        "name": "kl15opnlb7",
+        "owner": "Administrator",
+        "creation": "2027-01-01 12:01:31.281122",
+        "modified": "2027-01-01 12:01:31.281122",
+        "modified_by": "Administrator",
+        "docstatus": 0,
+        "idx": 3,
+        "skill_name": "SQL",
+        "experience": 1.0,
+        "level": "Advanced",
+        "parent": "EMP-001",
+        "parentfield": "skills",
+        "parenttype": "Employee",
+        "doctype": "Employee Skills"
+      }
+    ]
+  }
+]
